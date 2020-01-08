@@ -61,7 +61,7 @@ game_state.intro.prototype = {
             }
         );
 
-        //  Simple check for keyboard, press x to return to intro screen
+        //  Simple check for keyboard, press s switch to main game screen
         game.input.keyboard.onPressCallback = function(e) {
             console.log("key pressed: ", e);
             if (e == 's') {
