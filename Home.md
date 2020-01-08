@@ -4,7 +4,7 @@ Multiple Game Pages - this loads two game pages
 
 branch: [rickatech-plat](https://github.com/summitps-denali/202001_phaser/tree/rickatech-plat)
 
-Starts the introduction page [intro.js], which shows green background and just player sprite.  Pressing left or right arrow switches to the next game page [myGame2.js].
+Starts the introduction page [intro.js], which shows green background and just player sprite.  Press s switches to the next game page [myGame2.js].
 
 [[index.html](https://github.com/summitps-denali/202001_phaser/blob/rickatech-plat/myGame2/index.html)]
 ```<!doctype html> 
