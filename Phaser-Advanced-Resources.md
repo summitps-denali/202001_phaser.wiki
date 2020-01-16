@@ -2,8 +2,7 @@ The latest Phaser Engine code and documentation is available online.
 
 repl.it
 
-* [phaser](https://repl.it/@rickatech/phaser-0)
-It is possible to run phaser from a repl.it, though it will be limited in how it can be managed
+* It is possible to run phaser from a [repl.it](https://repl.it/@rickatech/phaser-0), though it will be limited in how it can be managed
 
 Resources
 
