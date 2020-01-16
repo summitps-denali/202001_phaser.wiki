@@ -1,7 +1,4 @@
-As of at 2019, the core Phaser Engine code is best downloaded and managed from its main git repository.  On your development server, git clone 
-
-`$ git clone 
-`
+The latest Phaser Engine code and documentation is available online.
 
 repl.it
 
