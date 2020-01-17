@@ -1,6 +1,6 @@
 Welcome to the 202001_phaser wiki!
 
-Multiple Game Pages - this loads two game pages
+# Multiple Game Pages - this loads two game pages
 
 branch: [rickatech-plat](https://github.com/summitps-denali/202001_phaser/tree/rickatech-plat)
 
@@ -80,3 +80,13 @@ game_state.intro.prototype = {
 
 game.state.add('intro', game_state.intro);
 ```
+
+# Playing Audio
+
+Modern web browsers allow loading and playing audio files with just a few lines of javascript code.  The real challenge is finding a freely distributable mp3 (or other web friendly audio format) file to upload to your development environment, then adjust your code to use.
+
+`const duckSound = new Audio();`
+`duckSound.src = "assets/duckQuack.mp3";`
+`duckSound.play(1);`
+
+
